@@ -14,4 +14,4 @@ Reverse Options: While going through a specific category a customer might select
 
 High-Quality Images: E-commerce is about buying products online and hence customers make their purchase on the basis of the images posted on the website. As the customers do not have the choice of feeling the product before buying it, they solely depend on the images. Thus, ensure you post images of high-resolution on your website. Have the layout of your product page designed carefully. You could even choose tiled thumbnails or product slideshows. Pixelated or blurred images would drive away customers.
 
-You can avail the services of professional [ecommerce web design kent](https://splatwebworks.co.uk/products/ecommerce-web-design) to create an effective and profitable e-commerce website that would drive more sales and help you to prosper.
+You can avail the services of professional [ecommerce web design Kent](https://splatwebworks.co.uk/products/ecommerce-web-design) to create an effective and profitable e-commerce website that would drive more sales and help you to prosper.
